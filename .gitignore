@@ -1,0 +1,28 @@
+# Android Studio and build output
+.gradle/
+.idea/
+.kotlin/
+build/
+captures/
+*.iml
+local.properties
+.DS_Store
+
+# Signing keys never belong in here
+*.jks
+*.keystore
+keystore.properties
+
+# APKs go on the Releases page
+*.apk
+*.aab
+app/release/
+app/debug/
+/release/
+/debug/
+
+# Local leftovers
+*.zip
+*-log.txt
+/old APKs/
+/extras/

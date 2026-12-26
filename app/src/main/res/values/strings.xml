@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Overall Launcher</string>
+    <string name="accessibility_summary">Edge launcher overlay and Back, Home, Recents buttons</string>
+    <string name="accessibility_description">Overall Launcher uses this service for two optional things: showing the edge launcher without Android\'s \"displaying over other apps\" notice, and pressing Back, Home and Recents from the nav arc. It does not read, collect or share anything on your screen.</string>
+</resources>
