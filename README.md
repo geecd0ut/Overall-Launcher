@@ -2,11 +2,12 @@
 
 # Overall Launcher
 
-A launcher that sits over all your other apps. Slide your thumb in from the screen edge, slide to a category, slide to an app, and let go to launch it. It works alongside your regular home screen.
+A launcher that pops up over all your other apps. Slide your thumb in from the screen edge, slide to a category, slide to an app, and let go to launch it. It works alongside your regular home screen and with any launcher you like; and it's always available: launch another app while you're already in one, without needing to return to the home screen!
 
-A fresh take on 5Primes' **ReLaunch** (2012–13), rebuilt from scratch for modern Android. None of the original code or artwork is used. Not affiliated with or endorsed by 5Primes.
+Back in the early 2010s, a dev called 5Primes released "ReLaunch", a launcher that worked on these exact same principles: it was quick, snappy, always available, auto-categorized your apps, and made it easy to change those categories. This launcher stopped being upkept and eventually the app was delisted from the Play Store.
 
-Made by gee.c, with assistance from Claude Code.
+I'm not a coder, so Claude did all the heavy lifting on this: I simply provided the original APK (which was decompiled and analyzed for features and methodology, but none of the original code or art was copied), then prompted my way through several modernizations and improvements. I find this launcher incredibly useful, so I hope some others find it useful as well. There's a ton of customization options already included, and I am open to suggestions for improvements, bugfixes, and new features.
+
 
 ## Install it
 
